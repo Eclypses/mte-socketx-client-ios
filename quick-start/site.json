@@ -1,0 +1,9 @@
+{
+  "site": "socketx.eclypses.com",
+  "page": "docs/client-libraries/iOS.md",
+  "version_file": "SocketX/Settings.swift",
+  "version_pattern": "socketXClientVersion = \"([^\"]+)\"",
+  "site_url": "https://socketx.eclypses.com",
+  "version_token": "%%V2_SWIFT_CLIENT%%",
+  "skill": "static/skills/integrate-socketx-mobile/references/ios.md"
+}
